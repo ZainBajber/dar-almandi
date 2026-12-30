@@ -52,6 +52,7 @@ addEventListener('keydown',e=>{if(!['PageDown','PageUp'].includes(e.key)||pos()>
 const mc=$('mist'),gl=mc.getContext('webgl',{premultipliedAlpha:true,alpha:true});let mist=()=>{mc.style.display='none'};
 let mAt=0;const trail=[];const wipe=(x,y)=>{trail.unshift({x:x/innerWidth,y:1-y/innerHeight,t:performance.now()});if(trail.length>14)trail.pop()};
 addEventListener('pointermove',e=>wipe(e.clientX,e.clientY),{passive:true});addEventListener('touchmove',e=>wipe(e.touches[0].clientX,e.touches[0].clientY),{passive:true});
+if(!gl){document.documentElement.classList.add('nomist');$('loadt').textContent='انزل وشوف الفيلم'}
 if(gl){const F=`precision highp float;uniform vec2 R;uniform float T,K;uniform vec3 W[14];
 float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
 float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+1.),f.x),f.y);}
