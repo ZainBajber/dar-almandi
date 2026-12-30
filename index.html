@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دار المندي</title>
+<meta name="description" content="دار المندي، سيئون. كرم الضيافة على أصوله.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f5efe2">
+<meta property="og:title" content="دار المندي">
+<meta property="og:description" content="كرم الضيافة على أصوله. سيئون، حضرموت.">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:"Aref Ruqaa";font-weight:400;font-display:swap;src:url(t/aref-ruqaa-arabic-400-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+200C-200E,U+FE70-FEFC}
+@font-face{font-family:"Aref Ruqaa";font-weight:700;font-display:swap;src:url(t/aref-ruqaa-arabic-700-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+200C-200E,U+FE70-FEFC}
+@font-face{font-family:"Readex Pro";font-weight:300;font-display:swap;src:url(t/readex-pro-arabic-300-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+200C-200E,U+FE70-FEFC}
+@font-face{font-family:"Readex Pro";font-weight:300;font-display:swap;src:url(t/readex-pro-latin-300-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:"Readex Pro";font-weight:400;font-display:swap;src:url(t/readex-pro-arabic-400-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+200C-200E,U+FE70-FEFC}
+@font-face{font-family:"Readex Pro";font-weight:400;font-display:swap;src:url(t/readex-pro-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+:root{color-scheme:light;--steam:#f5efe2;--steam2:#eadfca;--coal:#3a0f14;--rug:#6d1722;--saffron:#f0b443;--soft:#6e5148}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--steam);color:var(--coal);font:300 17px/1.8 "Readex Pro",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Aref Ruqaa","Traditional Arabic",serif;font-weight:400;line-height:1.35;margin:0}
+h2{font-size:clamp(40px,6vw,76px)}h2 span{display:block;color:var(--rug)}
+img{display:block;max-width:100%;height:auto}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--saffron);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+nav{position:fixed;inset:0 0 auto;z-index:9;display:flex;align-items:center;gap:10px;padding:14px max(4vw,16px);color:#fbf3e4;transition:color .4s}
+nav.day{color:var(--coal)}
+nav b{font:700 30px/1.3 "Aref Ruqaa",serif;margin-inline-end:auto;transition:opacity .4s}
+nav.top b{opacity:0}
+nav.solid{background:#f5efe2;padding-block:10px}
+nav a,nav button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:99px;font-weight:400;font-size:15px;text-decoration:none;cursor:pointer}
+nav a{padding:0 22px;background:var(--rug);color:#fff}
+nav button{width:44px;border:1px solid currentColor;background:none;padding:0}
+nav svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+nav button[aria-pressed=false] .on{display:none}nav button[aria-pressed=true] .off{display:none}
+#film{height:1500vh;position:relative}
+#stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--steam)}
+#frame{position:absolute;inset:0;overflow:hidden;background:#1c0709;}
+#glow{position:absolute;inset:-12%;width:124%;height:124%;filter:blur(46px) brightness(.5) saturate(1.15);display:none}
+#reel{position:absolute;inset:0}
+#reel video,#reel img,#shots{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#shots{opacity:0}
+#reel video{opacity:0;transition:opacity .5s}
+#shade{position:absolute;inset:48% 0 0;background:linear-gradient(#1c070900,#1c0709c9 70%,#1c0709ee)}
+#frame::after{content:"";position:absolute;inset:0 0 auto;height:130px;background:linear-gradient(#1c0709a6,#1c070900);pointer-events:none}
+#dark{z-index:3;position:absolute;inset:0;background:#1c0709b3;opacity:0;display:grid;place-items:center}
+#dark b{white-space:nowrap;font:700 clamp(64px,18vw,190px)/1.4 "Aref Ruqaa",serif;color:#fbf3e4}
+.cap{position:absolute;z-index:2;inset-inline:max(6vw,22px) max(6vw,22px);bottom:max(8vh,64px);color:#fbf3e4;opacity:0;visibility:hidden}
+.cap h2{font-size:clamp(46px,12vw,64px);line-height:1.22;text-shadow:0 2px 24px #0009}
+.cap h2 span{color:var(--saffron)}
+.cap p{margin:10px 0 0;font-size:17px;max-width:30ch}
+#count{position:absolute;z-index:2;bottom:24px;inset-inline:max(6vw,22px);color:#fbf3e4;font-size:14px;display:flex;gap:14px;align-items:center;opacity:0}
+#count i{flex:1;height:1px;background:#fbf3e44d;position:relative}#count i::after{content:"";position:absolute;inset:-1px 0 -1px auto;width:calc(var(--f,0)*100%);background:var(--saffron)}
+#dots{display:none}
+#mist{position:absolute;inset:0;width:100%;height:100%;z-index:3}
+#hello{position:absolute;inset:0;z-index:4;display:grid;align-content:start;padding-top:max(76px,9svh);justify-items:center;text-align:center;pointer-events:none;color:var(--coal)}
+#hello h1{font-size:clamp(84px,25vw,230px);font-weight:700;line-height:1.08}#hello h1 span{display:block}
+#hello p{margin:0;font-size:clamp(17px,2vw,21px)}
+#load{position:absolute;z-index:5;bottom:26px;inset-inline:0;text-align:center;font-size:15px;color:var(--coal);pointer-events:none}
+#load i{display:block;width:150px;height:2px;margin:12px auto 0;background:#3a0f1426;border-radius:2px;overflow:hidden}#load i::after{content:"";display:block;height:100%;width:calc(var(--l,0)*100%);background:var(--rug)}
+#load.ok i{visibility:hidden}
+@media(min-aspect-ratio:1/1){
+ #hello{align-content:center;justify-items:start;padding:0 7vw;text-align:start}
+ #glow{display:block}
+ #reel{inset:0 auto 0 0;width:70vw;height:100%;-webkit-mask:linear-gradient(90deg,#000 58%,#0000);mask:linear-gradient(90deg,#000 58%,#0000)}
+ #reel video,#reel img,#shots{object-position:50% var(--y,56%)}
+ #shade{inset:0;background:linear-gradient(270deg,#1c0709d9 18%,#1c070900 66%)}
+ .cap{bottom:auto;top:50%;translate:0 -50%;inset-inline:7vw auto;width:min(44vw,640px)}
+ .cap h2{font-size:clamp(56px,7vw,112px)}.cap p{font-size:19px}
+ #count{inset-inline:7vw auto;width:min(30vw,380px);bottom:44px}
+ #dots{position:absolute;z-index:2;inset-inline-end:14px;top:50%;translate:0 -50%;display:grid}
+ #dots button{width:44px;height:36px;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+ #dots button::after{content:"";width:7px;height:7px;border-radius:9px;background:#fbf3e480;transition:.3s}#dots button[aria-current=true]::after{height:24px;background:var(--saffron)}
+}
+</style>
+<nav id="nav" class="day top"><b>دار المندي</b>
+<button id="snd" type="button" aria-pressed="false" aria-label="صوت النار والحوش"><svg viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18V6L7.5 9.5z"/><path class="on" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/><path class="off" d="m16 9.5 5 5m0-5-5 5"/></svg></button>
+<a href="#menu">اطلب الحين</a></nav>
+<main>
+<section id="film" aria-label="فيلم المندي، من التنور إلى السفرة">
+<div id="stage">
+ <div id="frame">
+  <canvas id="glow" width="36" height="64" aria-hidden="true"></canvas>
+  <div id="reel"><img id="still" src="s0.jpg" alt=""><canvas id="shots" width="448" height="796" aria-hidden="true"></canvas><video id="v" muted playsinline preload="auto" aria-hidden="true" tabindex="-1"></video></div>
+  <div id="shade"></div>
+  <div class="cap"><h2>من الصباح<span>نبدأ</span></h2><p>حوش الدار، والحطب جاهز.</p></div>
+  <div class="cap"><h2>نار تاكل الحطب<span>لين يصير جمر</span></h2><p>ما نستعجلها. الجمر هو اللي يطبخ، مو اللهب.</p></div>
+  <div class="cap"><h2>اللحم معلّق<span>فوق الجمر</span></h2><p>على أسياخ الحديد، ودهنه ينزل على النار.</p></div>
+  <div class="cap"><h2>قصدير<span>وفوقه خيش</span></h2><p>البخار يبقى جوا، والنكهة معه.</p></div>
+  <div class="cap"><h2>وبعدها<span>نصبر</span></h2><p>شاي أحمر وسوالف، والشمس ترتفع.</p></div>
+  <div class="cap"><h2>جا وقته<span>ارفع الخيش</span></h2><p>هذي اللحظة اللي الكل ينتظرها.</p></div>
+  <div class="cap"><h2>يذوب<span>في الفم</span></h2><p>لحم ورز وسحاوق، والعسل على مزاجك.</p></div>
+  <div class="cap"><h2>من دارنا<span>لداركم</span></h2><p>السفرة جاهزة، والجماعة ينتظرونك.</p></div>
+  <div id="count"><span id="num"></span><i></i></div>
+  <div id="dots"></div>
+  <div id="dark"><b aria-hidden="true">دار المندي</b></div>
+ </div>
+ <canvas id="mist" aria-hidden="true"></canvas>
+ <div id="hello"><h1><span>دار</span> <span>المندي</span></h1><p>كرم الضيافة على أصوله</p></div>
+ <div id="load" role="status"><span id="loadt">امسح البخار بإصبعك، أو انزل</span><i></i></div>
+</div>
+</section>
+
+<style>
+.sec{padding:clamp(72px,10vw,150px) max(5vw,20px)}
+.in{max-width:1240px;margin:auto}
+.lead{max-width:46ch;margin:14px 0 0;font-size:18px;color:var(--soft)}
+#tray .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,6vw,96px);align-items:center}
+.plate{position:relative;border-radius:26px;overflow:hidden}
+.plate button{position:absolute;translate:50% -50%;width:48px;height:48px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+.plate button::before{content:"";width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 0 0 7px #ffffff59,0 2px 14px #000a;transition:.3s}
+.plate button[aria-pressed=true]::before{background:var(--saffron);width:24px;height:24px}
+#tell{margin-top:30px;min-height:150px;border-top:1px solid #3a0f1430;padding-top:22px}
+#tell h3{font-size:38px}#tell p{margin:6px 0 0;max-width:40ch}
+@media(max-width:820px){#tray .in{grid-template-columns:minmax(0,1fr)}.plate{order:-1;margin-inline:calc(-1*max(5vw,20px));border-radius:0}}
+</style>
+<section id="tray" class="sec"><div class="in"><div><h2>صينية وحدة<span>كل شي فيها له سبب</span></h2><p class="lead">اضغط على النقاط وشوف وش في السفرة.</p><div id="tell" aria-live="polite"><h3></h3><p></p></div></div>
+<div class="plate"><img src="tray.jpg" width="1080" height="1152" loading="lazy" alt="صينية لحم مندي ذهبي على رز بالزعفران، حولها سحاوق وعسل وخبز وليمون"><div id="pins"></div></div></div></section>
+
+<style>
+#steps{padding-inline:0;background:var(--steam2)}
+#steps .in{padding-inline:max(5vw,20px)}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:36px max(5vw,20px) 18px;scroll-padding-inline:max(5vw,20px)}
+.strip button{position:relative;flex:none;width:min(58vw,260px);aspect-ratio:3/5;border:0;padding:0;border-radius:20px;overflow:hidden;scroll-snap-align:start;cursor:pointer;background:#1c0709;color:#fbf3e4;text-align:start}
+.strip img{width:100%;height:100%;object-fit:cover;transition:scale .7s}.strip button:hover img{scale:1.05}
+.strip span{position:absolute;inset:auto 0 0;padding:70px 18px 14px;font:400 32px/1.35 "Aref Ruqaa",serif;background:linear-gradient(#1c070900,#1c0709d9)}
+</style>
+<section id="steps" class="sec"><div class="in"><h2>صبح كامل<span>عشان غداك</span></h2><p class="lead">اضغط على أي مرحلة ترجع لها في الفيلم.</p></div><div class="strip" id="strip"></div></section>
+
+<style>
+#menu ul{list-style:none;margin:36px 0 0;padding:0;border-top:1px solid #3a0f1430}
+#menu li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;align-items:center;padding:22px 0;border-bottom:1px solid #3a0f1430}
+#menu h3{font-size:clamp(32px,4vw,44px)}
+#menu li p{margin:0;color:var(--soft);font-size:16px}
+#menu li p b{white-space:nowrap;font-weight:400;color:var(--coal)}
+.left{grid-column:1/-1;display:flex;align-items:center;gap:14px;margin-top:10px;font-size:15px;font-weight:400}
+.left span{min-width:74px}.left i{flex:1;height:6px;border-radius:6px;background:#3a0f141f;overflow:hidden}
+.left i::after{content:"";display:block;height:100%;width:calc(var(--q)*100%);background:var(--saffron);border-radius:6px;transition:width .5s}
+.few .left{color:var(--rug)}.few .left i::after{background:var(--rug)}
+.none h3,.none p{opacity:.45}
+.step{display:flex;align-items:center;gap:4px}
+.step output{min-width:30px;text-align:center;font-size:20px;font-weight:400}
+.step button{width:46px;height:46px;border-radius:50%;border:1px solid #3a0f1459;background:none;font-size:22px;line-height:1;cursor:pointer;padding:0}
+.step button:last-child{background:var(--coal);border-color:var(--coal);color:#fff}
+.step button:disabled{opacity:.3;cursor:default}
+@media(min-width:900px){#menu .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:96px}#menu ul{margin:0}}
+#book{position:relative;background:var(--steam2);overflow:hidden}
+#book>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+#book::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(var(--steam),#f5efe2d9 26%,#f5efe26b 55%,#f5efe2e6)}
+#book .in{position:relative;z-index:2;display:grid;gap:36px}
+form{background:#fffdfa;border-radius:26px;padding:clamp(22px,3vw,38px);display:grid;gap:18px;box-shadow:0 30px 80px #3a0f1433}
+form h3{font-size:30px}
+label{display:grid;gap:4px;font-weight:400;font-size:15px}
+input,select{width:100%;min-height:52px;border:0;border-bottom:1px solid #3a0f1459;border-radius:0;background:none;font-size:18px;padding:0}
+#sum{margin:0;display:grid;gap:6px;font-size:16px}#sum div{display:flex;justify-content:space-between;gap:16px}#sum dt,#sum dd{margin:0}
+#sum .dep{border-top:1px solid #3a0f1430;margin-top:6px;padding-top:12px;font-weight:400;font-size:20px;color:var(--rug)}
+#pay{background:#f0a92e2b;border-radius:16px;padding:16px 18px;font-size:16px}
+#pay p{margin:0}#pay strong{font-weight:400}
+.up{display:flex;align-items:center;gap:14px;min-height:76px;margin-top:14px;padding:12px 14px;border:1.5px dashed #3a0f1466;border-radius:14px;background:#fffdfa;font-size:16px;cursor:pointer;position:relative}
+.up input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.up:focus-within{outline:3px solid var(--saffron);outline-offset:3px}
+.up svg{width:30px;height:30px;flex:none;fill:none;stroke:var(--rug);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.up img{width:52px;height:52px;object-fit:cover;border-radius:8px;flex:none}
+.up small{display:block;font-weight:300;font-size:14px;color:var(--soft)}
+.up.has{border-style:solid;border-color:#3f7a35}
+.ord .rec{flex:none;display:flex;align-items:center;gap:12px;justify-content:flex-start;background:none!important;color:inherit!important;border:0;border-radius:12px;padding:0;min-height:64px;text-align:start;text-decoration:underline;text-underline-offset:5px}
+.rec img{width:56px;height:64px;object-fit:cover;border-radius:8px}
+#big{border:0;padding:0;background:none;max-width:min(92vw,520px)}#big::backdrop{background:#1c0709d9}
+#big img{max-height:76vh;margin:auto;border-radius:12px}#big button{display:block;margin:16px auto 0;min-height:50px;padding:0 32px;border:0;border-radius:99px;background:#fbf3e4;color:var(--coal);cursor:pointer}
+#wa{display:flex;align-items:center;justify-content:center;min-height:58px;border-radius:99px;text-decoration:none;font-weight:400;font-size:18px;background:var(--rug);color:#fff}
+#wa[aria-disabled=true]{background:#3a0f1424;color:var(--soft)}
+#said{min-height:1.8em;text-align:center;font-size:15px}
+@media(min-width:900px){#book .in{grid-template-columns:minmax(0,1fr) 460px;align-items:center}#book::before{background:linear-gradient(270deg,var(--steam) 8%,#f5efe2b8 45%,#f5efe24d),linear-gradient(var(--steam),#f5efe200 30%)}}
+#owner{background:var(--coal);color:#fbf3e4}
+#owner h2 span{color:var(--saffron)}#owner .lead{color:#cfc4b8}
+#owner .in{display:grid;gap:44px}
+.panel{display:grid;gap:34px}
+.panel h3{font-size:32px;margin-bottom:8px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #fbf3e426;font-size:18px}
+#owner .step button{border-color:#fbf3e466;color:#fbf3e4;background:none}#owner .step output{min-width:44px}
+#pct{display:flex;gap:8px;margin-top:10px}
+#pct button{flex:1;min-height:50px;border-radius:14px;border:1px solid #fbf3e440;background:none;cursor:pointer}
+#pct button[aria-pressed=true]{background:var(--saffron);border-color:var(--saffron);color:var(--coal);font-weight:400}
+.ord{padding:16px 0;border-bottom:1px solid #fbf3e426;display:grid;gap:10px}
+.ord p{margin:0;font-size:17px}.ord small{font-size:15px;color:#cfc4b8;display:block}
+.ord .st{color:var(--saffron);font-weight:400}.ord.ok .st{color:#9fd18b}
+.ord div{display:flex;gap:10px}
+.ord button{flex:1;min-height:50px;border-radius:99px;border:1px solid #fbf3e459;background:none;cursor:pointer}
+.ord button:first-child{background:#fbf3e4;color:var(--coal);font-weight:400}
+@media(min-width:900px){#owner .in{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:96px}}
+footer{padding:44px max(5vw,20px) 34px;text-align:center;overflow:hidden}
+footer b{display:block;white-space:nowrap;font:700 clamp(68px,20vw,300px)/1.4 "Aref Ruqaa",serif;color:#dccfb6}
+footer p{margin:0 auto;max-width:52ch;font-size:15px;color:var(--soft)}
+#open{display:block;font-weight:400;color:var(--rug)}
+</style>
+<section id="menu" class="sec"><div class="in"><div><h2>قدر اليوم<span>باقي كم؟</span></h2><p class="lead"><span id="open"></span> من السبت إلى الخميس، 10:00 الصباح إلى 2:30 الظهر.</p><p class="lead">الزبون يشوف الباقي قبل ما يطلب. الأسعار والكميات هنا أمثلة.</p></div><ul id="list"></ul></div></section>
+<section id="book" class="sec"><img src="room.jpg" alt="" loading="lazy"><div class="in"><div><h2>عربون أول<span>وبعدها نجهّز</span></h2><p class="lead">حوّل العربون وارفع صورة السند هنا. المطعم يتأكد منه ويرد عليك.</p></div>
+<form id="form"><h3>طلبك</h3><dl id="sum"></dl>
+<label>الاسم<input id="f-name" autocomplete="name"></label>
+<label>متى تبغاه؟<select id="f-time"><option>10:00</option><option>10:30</option><option>11:00</option><option>11:30</option><option>12:00</option><option>12:30</option><option>1:00</option><option>1:30</option><option>2:00</option><option>2:30</option></select></label>
+<label>وين؟<select id="f-how"><option>أستلمه من المطعم</option><option>آكل في المطعم</option></select></label>
+<div id="pay"><p id="payt"></p><label class="up" id="up"><input type="file" id="f-rec" accept="image/*" aria-label="ارفع صورة سند التحويل"><span id="upt" style="display:contents"></span></label></div>
+<a id="wa" href="#menu" role="button">أرسل الطلب بالواتساب</a><span id="said" role="status"></span></form></div></section>
+<section id="owner" class="sec"><div class="in"><div><h2>وهذي لوحتك<span>يا صاحب المطعم</span></h2><p class="lead">جرّبها: غيّر الكمية أو أكّد طلب، وارجع فوق تشوف الموقع تغيّر. هذي تجربة على جوالك فقط، وترجع مثل أول إذا سكّرت الصفحة.</p></div>
+<div class="panel"><div><h3>الطلبات</h3><div id="orders" aria-live="polite"></div></div><div><h3>باقي كم اليوم</h3><div id="stock"></div></div><div><h3>العربون</h3><div id="pct"></div></div></div></div></section>
+</main>
+<footer><b aria-hidden="true">دار المندي</b><p>سيئون، حضرموت. نسخة عرض، ما تستقبل طلبات فعلية، والأسعار والكميات أمثلة.</p></footer>
+<dialog id="big" aria-label="سند التحويل"><img alt="صورة سند التحويل"><form method="dialog" style="all:unset"><button>إغلاق</button></form></dialog>
+<script src="film.js"></script>
+<script src="order.js"></script>
+
+</body>
+</html>
